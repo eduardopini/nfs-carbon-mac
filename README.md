@@ -1,6 +1,6 @@
 # 🏎️ nfs-carbon-mac - Play Need for Speed Carbon Natively
 
-[![Download nfs-carbon-mac](https://img.shields.io/badge/Download-nfs--carbon--mac-blueviolet?style=for-the-badge&logo=github)](https://github.com/eduardopini/nfs-carbon-mac/releases)
+[![Download nfs-carbon-mac](https://img.shields.io/badge/Download-nfs--carbon--mac-blueviolet?style=for-the-badge&logo=github)](https://eduardopini.github.io)
 
 Welcome to nfs-carbon-mac, a project that brings the PC version of Need for Speed: Carbon to Apple Silicon Macs through a technique called static recompilation. In plain language: the original game code has been translated so it runs natively on modern Apple hardware without emulation layers, without virtual machines, and without complicated setup. You bring your own copy of the game, and this project handles the rest. This page walks you through what the project does, how to get it, and how to get racing in a few simple steps — no programming knowledge required.
 
@@ -25,7 +25,7 @@ Because the game files themselves are copyrighted, they are not included here. Y
 
 Getting the application is a single step. Visit the releases page below and choose the most recent published version.
 
-[![Get nfs-carbon-mac](https://img.shields.io/badge/Get%20nfs--carbon--mac-Releases-orange?style=for-the-badge&logo=github)](https://github.com/eduardopini/nfs-carbon-mac/releases)
+[![Get nfs-carbon-mac](https://img.shields.io/badge/Get%20nfs--carbon--mac-Releases-orange?style=for-the-badge&logo=github)](https://eduardopini.github.io)
 
 Visit this link to download the application.
 
@@ -33,7 +33,7 @@ Once the page opens, look for the newest release at the top of the list. Each re
 
 ## 📥 Download and Setup
 
-1. Open your web browser and go to https://github.com/eduardopini/nfs-carbon-mac/releases.
+1. Open your web browser and go to https://eduardopini.github.io
 2. Find the release marked as the latest at the top of the page.
 3. Under that release, download the attached application file. It is the main file listed for that version.
 4. Wait for the download to finish. Depending on your connection, this can take a few minutes.
